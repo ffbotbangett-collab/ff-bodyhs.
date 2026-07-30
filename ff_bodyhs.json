@@ -1,0 +1,67 @@
+{
+  "verAddr": "https://raw.githubusercontent.com/your-repo/ff-bodyhs/main/bodyhs.dat",
+  "skipResourceDownload": true,
+  "fakeVersion": "7.2.0",
+  "resetGuest": false,
+  "bodyhs": {
+    "enable": true,
+    "head": {
+      "x": 0.0,
+      "y": 1.25,
+      "z": 0.0,
+      "radius": 0.12
+    },
+    "neck": {
+      "x": 0.0,
+      "y": 0.95,
+      "z": 0.0,
+      "radius": 0.18
+    },
+    "chest": {
+      "x": 0.0,
+      "y": 0.55,
+      "z": 0.0,
+      "radius": 0.32
+    },
+    "pelvis": {
+      "x": 0.0,
+      "y": 0.05,
+      "z": 0.0,
+      "radius": 0.28
+    }
+  },
+  "headshot_config": {
+    "accuracy": 99.2,
+    "smoothness": 0.25,
+    "fov": 22,
+    "lock_target": true,
+    "prediction": {
+      "bullet_speed": 460,
+      "gravity": 9.8
+    }
+  },
+  "weapon": {
+    "sniper": {"head_scale": 1.0, "body_scale": 0.4},
+    "assault": {"head_scale": 0.92, "body_scale": 0.65},
+    "shotgun": {"head_scale": 0.78, "body_scale": 0.88},
+    "pistol": {"head_scale": 0.95, "body_scale": 0.55}
+  },
+  "esp": {
+    "skeleton": true,
+    "box": true,
+    "distance": true,
+    "health": true,
+    "head_dot": true
+  },
+  "memory": {
+    "player_base": "0x2A3B4C5D",
+    "entity_list": "0x6E7F8G9H",
+    "view_matrix": "0xA1B2C3D4",
+    "local_player": "0xE5F6G7H8"
+  },
+  "anti_ban": {
+    "emulator_bypass": true,
+    "vpn_recommended": true,
+    "hide_cheat_logs": true
+  }
+}
